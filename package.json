@@ -63,5 +63,8 @@
   },
   "dependencies": {
     "commander": "^13.1.0"
+  },
+  "overrides": {
+    "picomatch@2": "2.3.2"
   }
 }
